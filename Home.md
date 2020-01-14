@@ -38,4 +38,5 @@ Das Vorgehen wäre dann etwa wie folgt:
 - Möglich wäre, dass das Mitglied die Rechnung in gewissen Grenzen modifizieren kann, z.B. selbst Solibeitrag eingeben.
 - Oder der Rechnungsbetrag ist offen und die Rechnungsbuchung wird aufgrund des effektiven Zahlungsbetrages angepasst.
 - In beiden Fällen wäre der Rechnungsbetrag erst nach erfolgter Zahlungs definitiv. Der Fibu Export müsste dem Rechnung tragen und nur die bezahlten Rechnungen exportieren.
-- Wollen wir Verrechnungen (z.B. Spesen, Anschaffungen welche Mitglieder für die Genossenschaft getätigt haben) unterstützen?   
+- Wollen wir Verrechnungen (z.B. Spesen, Anschaffungen welche Mitglieder für die Genossenschaft getätigt haben) unterstützen?
+- Müssen wir uns um MWST kümmern? Oder reicht das in Fibu? Oder aus irgendeinem Grund gar kein Thema?
